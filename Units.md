@@ -21,6 +21,7 @@ The Ambusher factory produces cloaked or stealthed units. It's equipped with a f
 |Health|800|
 |Cost|100|
 |Move speed|2.2 (66 elmo/s)|
+|Build speed|5bp|
 |Jamming Radius|450|
 |Recloak time|2s|
 |Abilities|Area Cloak, Cloak regen (10hp/s)|

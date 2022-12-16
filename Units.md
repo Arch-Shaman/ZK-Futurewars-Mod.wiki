@@ -13,6 +13,23 @@ Note: Future Wars is in active development, and as such this data may be out of 
 
 The Ambusher factory produces cloaked or stealthed units. It's equipped with a free radar jammer + cloak field. Most units from this factory are glass-cannon types: exceptional damage (per buck), lowish health, and fairly fast.
 
+## Constructor: Mirage
+![image](https://user-images.githubusercontent.com/48730089/208151867-91f335e5-0e09-4b2a-93a0-1bb4169f90a1.png)
+
+| | |
+|----|----|
+|Health|800|
+|Cost|100|
+|Move speed|2.2 (66 elmo/s)|
+|Jamming Radius|450|
+|Recloak time|2s|
+|Abilities|Area Cloak, Cloak regen (10hp/s)|
+|Area Cloak Upkeep|4![smallerpower](https://user-images.githubusercontent.com/48730089/208153357-f49c539a-e15e-416d-86f7-11d96f0a5e6c.png)|
+|Area Cloak Radius|300 elmos|
+
+The Mirage is a bit of an upgrade from the standard Conjurer. It can cloak for free, has a very small decloak radius, and can regenerate while cloaked.
+
+
 ## Raider: Lurker
 ![image](https://user-images.githubusercontent.com/48730089/208058181-47287bbd-f81a-4055-8b7b-828217016f78.png)
 
@@ -20,7 +37,7 @@ The Ambusher factory produces cloaked or stealthed units. It's equipped with a f
 |----|----|
 |Health|120|
 |Cost|50m|
-|Abilities|Personal Stealth (Cannot be seen on radar)|
+|Abilities|Personal Stealth (Cannot be seen on radar), Stationary Cloak, Cloak Regen (15hp/s)|
 |Move speed|4.5 (135 elmo/sec)|
 |Weapon 1|TRV-886 Shotgun|
 |Damage|10.1x16|

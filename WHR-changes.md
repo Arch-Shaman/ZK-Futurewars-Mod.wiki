@@ -3,7 +3,7 @@ FW uses a custom system of WHR based on hard coded values. These values are the 
 | Rank color | WHR |
 | ------------- | ------------- |
 | Rainbow star | Developer |
-| Purple | >=2900 |
+| Purple | ≥2900 |
 | Blue | 2600-2899 |
 | Silver | 2300-2599 |
 | Gold | 2000-2299 |
